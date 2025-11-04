@@ -1,0 +1,20 @@
+{
+  "name": "Force Directed Graph (D3)",
+  "description": "Enhanced force-directed network graph using D3.js for Looker Studio (Community Visualization). Supports optional group coloring, tooltips, zoom/pan.",
+  "resources": {
+    "js": [
+      "index.js"
+    ],
+    "css": [
+      "styles.css"
+    ]
+  },
+  "components": [
+    {
+      "id": "networkGraph",
+      "name": "Network Graph",
+      "description": "Force-directed layout using D3.js"
+    }
+  ],
+  "devMode": true
+}
